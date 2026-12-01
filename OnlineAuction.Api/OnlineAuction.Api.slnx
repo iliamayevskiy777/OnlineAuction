@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../OnlineAuction.Tests/OnlineAuction.Tests.csproj" />
+  <Project Path="OnlineAuction.Api.csproj" />
+</Solution>
