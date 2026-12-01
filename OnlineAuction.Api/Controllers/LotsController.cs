@@ -19,6 +19,13 @@ public class LotsController(
 {
     // ───── CRUD ─────
 
+    /// <summary>Список доступних категорій лотів.</summary>
+    [HttpGet("categories")]
+    public ActionResult<IEnumerable<string>> GetCategories()
+    {
+        return Ok(Enum.GetNames<LotCategory>());
+    }
+
     /// <summary>Список лотів з фільтрацією за статусом, категорією або продавцем.</summary>
     [HttpGet]
     public async Task<ActionResult<IEnumerable<AuctionLotResponseDto>>> GetAll(
