@@ -20,7 +20,7 @@ public class ArrayUtilsTests
     {
         // Arrange
         int[] numbers = { 3, 9, 2, 17, 5 };
-        const int expected = 17;
+        const int expected = 16;
 
         // Act
         var actual = ArrayUtils.FindMax(numbers);

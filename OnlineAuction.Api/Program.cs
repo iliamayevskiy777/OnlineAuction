@@ -110,7 +110,6 @@ app.UseMiddleware<ExceptionHandlingMiddleware>();
 app.UseSwagger();
 app.UseSwaggerUI();
 
-// Автентифікація та Авторизація
 app.UseAuthentication();
 app.UseAuthorization();
 
