@@ -1,0 +1,130 @@
+[
+  {
+    "Id": 1,
+    "Name": "\u0421\u0435\u0440\u0433\u0456\u0439",
+    "Email": "sergiy@gmail.com",
+    "Phone": "407985873143",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:31.6084487Z"
+  },
+  {
+    "Id": 2,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:33.8000207Z"
+  },
+  {
+    "Id": 3,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:35.7353614Z"
+  },
+  {
+    "Id": 4,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:37.8740476Z"
+  },
+  {
+    "Id": 5,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:39.623916Z"
+  },
+  {
+    "Id": 6,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:40.4529758Z"
+  },
+  {
+    "Id": 7,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:40.6003787Z"
+  },
+  {
+    "Id": 8,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:40.7955735Z"
+  },
+  {
+    "Id": 9,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:40.929636Z"
+  },
+  {
+    "Id": 10,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "407985873143",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:41.2136912Z"
+  },
+  {
+    "Id": 11,
+    "Name": "string",
+    "Email": "user@example.com",
+    "Phone": "\u002B469282231159",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:35:41.7691315Z"
+  },
+  {
+    "Id": 12,
+    "Name": "\u041F\u0435\u0442\u0440\u043E",
+    "Email": "user@example.com",
+    "Phone": "\u002B0967806754",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:38:32.117636Z"
+  },
+  {
+    "Id": 13,
+    "Name": "\u041F\u0435\u0442\u0440\u043E",
+    "Email": "user@example.com",
+    "Phone": "\u002B0967806754",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:38:39.9749716Z"
+  },
+  {
+    "Id": 14,
+    "Name": "\u041F\u0435\u0442\u0440\u043E",
+    "Email": "user@example.com",
+    "Phone": "\u002B123292469710938",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:39:42.2106841Z"
+  },
+  {
+    "Id": 15,
+    "Name": "\u041E\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440",
+    "Email": "qwerty@example.com",
+    "Phone": "\u002B4686968839152",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:44:30.577008Z"
+  },
+  {
+    "Id": 17,
+    "Name": "\u0414\u043C\u0438\u0442\u0440\u043E",
+    "Email": "user@example.com",
+    "Phone": "0020341449785",
+    "IsVerified": true,
+    "RegisteredAt": "2026-10-18T14:48:57.7362976Z"
+  }
+]

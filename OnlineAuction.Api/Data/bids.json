@@ -1,0 +1,13 @@
+[
+  {
+    "Id": 1,
+    "LotId": 1,
+    "BidderName": "\u0414\u0435\u043D\u0438\u043C",
+    "BidderEmail": "denis@gmail.com",
+    "Amount": 1200,
+    "DepositAmount": 120.00,
+    "DepositStatus": "Held",
+    "Status": "Leading",
+    "PlacedAt": "2026-10-18T18:04:41.3588122Z"
+  }
+]
