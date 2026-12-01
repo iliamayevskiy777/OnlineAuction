@@ -12,8 +12,9 @@ public class MongoDbClient
     private MongoDbClient()
     {
 
-        const string connectionString =
-            "mongodb+srv://iliamayevskiy_db_user:1234567890@cluster0.zuptn76.mongodb.net/?compressors=zlib";
+        var connectionString =
+            Environment.GetEnvironmentVariable("MONGO_URL")
+            ?? "mongodb+srv://iliamayevskiy_db_user:1234567890@cluster0.zuptn76.mongodb.net/?compressors=zlib";
 
         var settings = MongoClientSettings.FromConnectionString(connectionString);
 
