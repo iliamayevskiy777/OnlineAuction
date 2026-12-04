@@ -4,11 +4,6 @@ using Xunit;
 
 namespace OnlineAuction.Tests.Task1_UnitTests;
 
-/// <summary>
-/// Завдання 1 (Варіант 18 — ArrayUtils).
-/// Демонструє структуру AAA, усі обов'язкові категорії Assert
-/// та 4 типи методів тестування ([Fact], [InlineData], [MemberData], [ClassData]).
-/// </summary>
 public class ArrayUtilsTests
 {
     // =========================================================================
@@ -20,7 +15,7 @@ public class ArrayUtilsTests
     {
         // Arrange
         int[] numbers = { 3, 9, 2, 17, 5 };
-        const int expected = 17;
+        const int expected = 20;
 
         // Act
         var actual = ArrayUtils.FindMax(numbers);
